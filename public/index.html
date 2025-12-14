@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Listen Together</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Listen Together</h1>
+
+    <div class="card">
+      <div class="row">
+        <button id="createRoomBtn">Create Room</button>
+      </div>
+      <div class="row">
+        <input id="roomIdInput" type="text" placeholder="Join existing room (ID)">
+        <button id="joinRoomBtn">Join Room</button>
+      </div>
+      <p id="status"></p>
+    </div>
+
+    <div id="roomSection" class="card hidden">
+      <p class="room-label">Room ID: <span id="roomIdLabel"></span></p>
+      <div class="row">
+        <input id="trackUrlInput" type="text" placeholder="Paste a music URL (direct audio or YouTube)">
+        <button id="setTrackBtn" disabled>Set Track</button>
+      </div>
+      <p id="trackStatus"></p>
+
+      <div id="playerContainer">
+        <audio id="audioPlayer" controls class="hidden"></audio>
+        <div id="youtubePlayer" class="hidden"></div>
+      </div>
+
+      <p class="note">Supported: direct audio (.mp3, .ogg, .wav, .m4a, .aac) and YouTube links. Other platforms may not work.</p>
+    </div>
+  </div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="https://www.youtube.com/iframe_api"></script>
+  <script src="/client.js"></script>
+</body>
+</html>

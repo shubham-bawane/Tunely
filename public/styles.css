@@ -1,0 +1,109 @@
+* {
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: #f5f7fb;
+  color: #1f2933;
+}
+
+.container {
+  max-width: 720px;
+  margin: 40px auto;
+  padding: 0 16px;
+}
+
+h1 {
+  text-align: center;
+  color: #1b4b8a;
+}
+
+.card {
+  background: #fff;
+  padding: 20px;
+  margin-top: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.row {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 10px;
+  flex-wrap: wrap;
+}
+
+input[type="text"] {
+  flex: 1;
+  min-width: 220px;
+  padding: 10px;
+  border: 1px solid #d0d7e2;
+  border-radius: 8px;
+}
+
+button {
+  padding: 10px 14px;
+  border: none;
+  background: #1b4b8a;
+  color: #fff;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.1s ease;
+}
+
+button:hover {
+  background: #163d71;
+}
+
+button:disabled {
+  background: #9db1ce;
+  cursor: not-allowed;
+}
+
+#status,
+#trackStatus {
+  min-height: 20px;
+  color: #3b4256;
+}
+
+.room-label {
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+#playerContainer {
+  margin-top: 14px;
+}
+
+#audioPlayer {
+  width: 100%;
+  margin-top: 10px;
+}
+
+#youtubePlayer {
+  width: 100%;
+  max-width: 100%;
+  height: 315px;
+  background: #000;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.note {
+  font-size: 0.9rem;
+  color: #5c6475;
+  margin-top: 10px;
+}
+
+.hidden {
+  display: none;
+}
+
+@media (max-width: 520px) {
+  button {
+    width: 100%;
+  }
+}
